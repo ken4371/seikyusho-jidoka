@@ -1,0 +1,13 @@
+  :root { --ink:#1d2321; --sub:#5d6a66; --line:#e3e8e6; --accent:#5b8c3e; --bg:#fbfcfb; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;
+         line-height:1.9; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:72px 28px 96px; }
+  .eyebrow { font-size:12px; letter-spacing:.18em; color:var(--accent); font-weight:600; text-transform:uppercase; }
+  h1 { font-size:28px; line-height:1.4; margin:12px 0 8px; font-weight:700; }
+  .date { color:var(--sub); font-size:13px; margin:0 0 40px; }
+  h2 { font-size:15px; margin:40px 0 10px; padding-top:22px; border-top:1px solid var(--line); letter-spacing:.04em; }
+  p, li { font-size:15px; } ul { padding-left:1.2em; margin:0; } li { margin:4px 0; }
+  a { color:var(--accent); }
+  footer { margin-top:64px; padding-top:24px; border-top:1px solid var(--line); font-size:13px; color:var(--sub); }
